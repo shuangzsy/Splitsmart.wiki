@@ -1,3 +1,3 @@
 Welcome to the Splitsmart wiki!
-* MVP list
+* [MVP List](https://github.com/shuangzsy/Splitsmart/wiki/MVP-list)
 * Schema
