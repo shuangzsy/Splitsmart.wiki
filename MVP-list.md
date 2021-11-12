@@ -1,4 +1,3 @@
-# MVP List
 Splitsmart, a Splitwise clone, is a tool for friends and roommates to track bills and other shared expenses, so that everyone gets paid back. 
 
 ## 1. Hosting on Heroku (11/19/2021)
