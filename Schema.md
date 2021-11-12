@@ -22,7 +22,7 @@
 | description   | string    |                       |
 | total_expense | integer   | not null              |
 | creator_id    | string    | not null, indexed,foreign key |
-| create_date   | date      |                       |
+| create_date   | date      | not null                      |
 
 * creator_id references users
 * index on creator_id 
