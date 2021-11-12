@@ -51,5 +51,4 @@
 
 * user1_id references users
 * user2_id references users
-* index on user1_id
-* index on user2_id       
+* index on [:user1_id, :user2_id], unique: true    
