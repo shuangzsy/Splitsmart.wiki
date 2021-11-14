@@ -1,0 +1,58 @@
+{
+  entities:{
+    users:{
+      1:{
+        id: 1,
+        email: user1@sz.com,
+        username:"sunny",
+        phoneNum: 123456789
+      }
+      2:{
+        id: 2,
+        email: user2@sz.com,
+        username:"rainy"
+      }
+    }
+    expenses:{
+      1:{
+        id: 1,
+        description: "Jenny's kitchen",
+        totalExpense: 50,
+        creatorId: 1
+      }
+
+    }
+    splits:{
+      1:{
+        id: 1,
+        expenseId: 1,
+        userId: 1,
+        oweAmount: 20,
+        comment: "nice restaurant"
+      }
+      2:{
+        id: 2,
+        expenseId: 1,
+        userId: 2,
+        oweAmount: 30,
+      }
+    }
+    friends:{
+      1:{
+        id: 1,
+        user1Id: 1,
+        user2Id: 2
+      }
+    }
+    ui: {
+      loading: true/false,
+      modal: true/false
+    }
+    errors: {
+      login: ["Incorrect email/password combination"]
+    }
+    session: {
+      currentUserId: 1
+    }
+  }
+}
