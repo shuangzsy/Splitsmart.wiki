@@ -1,3 +1,4 @@
+```````
 {
   entities:{
     users:{
@@ -20,7 +21,6 @@
         totalExpense: 50,
         creatorId: 1
       }
-
     }
     splits:{
       1:{
