@@ -19,7 +19,7 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| description   | string    |                       |
+| description   | text    | not null                      |
 | total_expense | integer   | not null              |
 | creator_id    | string    | not null, indexed,foreign key |
 | create_date   | date      | not null                      |
