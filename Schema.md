@@ -51,7 +51,7 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id      | integer   | not null, primary key |
-| split_id    | integer   | not null, indexed, foreign key |
+| expense_id    | integer   | not null, indexed, foreign key |
 | author_id   | integer      | not null, indexed, foreign key|
 | commentDetails     | text         | not null                      |
 | created_at      | datetime  | not null                      |
