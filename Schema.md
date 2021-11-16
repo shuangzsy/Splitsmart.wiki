@@ -39,7 +39,6 @@
 | expense_id    | integer   | not null, indexed, foreign key |
 | user_id       | string    | not null, indexed, foreign key |
 | owe_amount    | integer   | not null              |
-| comment       | text      |                       |
 | created_at      | datetime  | not null                      |
 | updated_at      | datetime  |  not null                     |
   
