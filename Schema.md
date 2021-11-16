@@ -23,7 +23,7 @@
 | total_expense | integer   | not null              |
 | creator_id    | string    | not null, indexed,foreign key |
 | create_date   | date      | not null                      |
-| group        | string    |                        |
+| group_name        | string    |                        |
 | settled      | boolean   |not null|
 | created_at      | datetime  | not null                      |
 | updated_at      | datetime  |  not null                     |
