@@ -53,7 +53,7 @@
 | id      | integer   | not null, primary key |
 | expense_id    | integer   | not null, indexed, foreign key |
 | author_id   | integer      | not null, indexed, foreign key|
-| commentDetails     | text         | not null                      |
+| comment_details     | text         | not null                      |
 | created_at      | datetime  | not null                      |
 | updated_at      | datetime  |  not null                     |
 
