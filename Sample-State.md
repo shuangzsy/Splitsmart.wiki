@@ -28,7 +28,8 @@
         expenseId: 1,
         userId: 1,
         oweAmount: 20,
-        comment: "nice restaurant"
+        group: restaurant
+        settled: false
       }
       2:{
         id: 2,
@@ -37,6 +38,13 @@
         oweAmount: 30,
       }
     }
+    comments:{
+      1:{
+        id: 1,
+        expenseId: 1
+        commentDetails: "too expensive"
+      }
+
     friends:{
       1:{
         id: 1,
