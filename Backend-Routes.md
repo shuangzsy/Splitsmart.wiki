@@ -1,18 +1,18 @@
 # HTML
-* GET / StaticPagesController#root
+* `GET / StaticPagesController#root`
 # API Endpoints
 ## users
-* POST /api/users - sign up
+* `POST /api/users` - sign up
 ## session
-* POST /api/session - log in
-* DELETE /api/session - log out
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
 ## expense
-* GET /api/expense - returns all expenses 
-* GET /api/expense/:id - returns selected expense
-* POST /api/expense - creates an expense
-* PATCH /api/expense/:id - edit an expense
-* DELETE /api/expense/:id - remove an expense
+* `GET /api/expense` - returns all expenses 
+* `GET /api/expense/:id` - returns selected expense
+* `POST /api/expense` - creates an expense
+* `PATCH /api/expense/:id` - edit an expense
+* `DELETE /api/expense/:id` - remove an expense
 ## friends
-* GET /api/friends - return all friends
-* GET /api/friends/:id - return the friend with relevant expenses (filtered by data/params)
-* DELETE /api/friends/:id - remove the friend
+* `GET /api/friends` - return all friends
+* `GET /api/friends/:id` - return the friend with relevant expenses (filtered by data/params)
+* `DELETE /api/friends/:id` - remove the friend
