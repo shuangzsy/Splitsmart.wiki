@@ -18,6 +18,6 @@
 * `PATCH /api/comment/:id` - edit a comment
 * `DELETE /api/comment/:id` - delete a comment
 ## friends
-* `GET /api/friends` - return all friends
-* `GET /api/friends/:id` - return the friend with relevant expenses (filtered by data/params)
+* `GET /api/friends` - return all friends of current user
+* `GET /api/friends/:id` - return specific friend with relevant expenses (filtered by data/params)
 * `DELETE /api/friends/:id` - remove the friend
