@@ -41,7 +41,8 @@
     comments:{
       1:{
         id: 1,
-        expenseId: 1
+        expenseId: 1,
+        authorId: 1,
         commentDetails: "too expensive"
       }
 
