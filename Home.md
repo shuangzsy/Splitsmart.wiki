@@ -3,3 +3,4 @@ Welcome to the Splitsmart wiki!
 * [MVP List](https://github.com/shuangzsy/Splitsmart/wiki/MVP-list)
 * [Schema](https://github.com/shuangzsy/Splitsmart/wiki/Schema)
 * [Sample State](https://github.com/shuangzsy/Splitsmart/wiki/Sample-State)
+* [Frontend Routes](https://github.com/shuangzsy/Splitsmart/wiki/frontend-routes)
