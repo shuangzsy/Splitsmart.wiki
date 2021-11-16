@@ -4,3 +4,4 @@ Welcome to the Splitsmart wiki!
 * [Schema](https://github.com/shuangzsy/Splitsmart/wiki/Schema)
 * [Sample State](https://github.com/shuangzsy/Splitsmart/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/shuangzsy/Splitsmart/wiki/frontend-routes)
+[Backend Routes](https://github.com/shuangzsy/Splitsmart/wiki/Backend-Routes)
