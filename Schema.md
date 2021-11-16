@@ -53,7 +53,7 @@
 | id      | integer   | not null, primary key |
 | split_id    | integer   | not null, indexed, foreign key |
 | author_id   | integer      | not null, indexed, foreign key|
-| comment     | text         | not null                      |
+| commentDetails     | text         | not null                      |
 | created_at      | datetime  | not null                      |
 | updated_at      | datetime  |  not null                     |
 
