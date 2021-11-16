@@ -49,7 +49,7 @@
 | id      | integer   | not null, primary key |
 | split_id    | integer   | not null, indexed, foreign key |
 | author_id   | integer      | not null, indexed, foreign key|
-| comment     | text         |                       |
+| comment     | text         | not null                      |
 
 * split_id references split
 * author_id references user
