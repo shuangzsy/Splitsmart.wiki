@@ -6,7 +6,7 @@
         id: 1,
         email: user1@sz.com,
         username:"sunny",
-        phoneNum: 123456789
+        phoneNum: "123456789"
       }
       2:{
         id: 2,
