@@ -1,0 +1,16 @@
+* /
+  * Splash
+* /login
+  * SessionForm
+* /signup
+  * SessionForm
+* /users/:userId
+  * ProfileComponent
+  * ExpenseIndex
+    * ExpenseIndexItem
+* /expense/new
+  * ExpenseForm
+* /expense/:expenseId
+  * ExpenseShow
+* /expense/:expenseId/edit
+  * ExpenseForm
