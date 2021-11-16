@@ -49,7 +49,8 @@
       modal: true/false
     }
     errors: {
-      login: ["Incorrect email/password combination"]
+      login: ["Incorrect email/password combination"],
+      signUp: ["Password is too short", "Email address has already been used"]
     }
     session: {
       currentUserId: 1
