@@ -8,6 +8,8 @@
   * ProfileComponent
   * ExpenseIndex
     * ExpenseIndexItem
+  * FriendIndex
+    * FriendIndexItem
 * /expense/new
   * ExpenseForm
 * /expense/:expenseId
