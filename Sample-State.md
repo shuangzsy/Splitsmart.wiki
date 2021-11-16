@@ -28,7 +28,7 @@
         expenseId: 1,
         userId: 1,
         oweAmount: 20,
-        group: restaurant
+        groupName: restaurant
         settled: false
       }
       2:{
