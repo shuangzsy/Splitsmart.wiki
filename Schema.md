@@ -24,11 +24,11 @@
 | creator_id    | string    | not null, indexed,foreign key |
 | create_date   | date      | not null                      |
 | group        | string    |                        |
-
+| settled      | boolean   |not null|
 * creator_id references users
 * index on creator_id 
 
-## split info
+## split
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -41,6 +41,18 @@
 * user_id references users
 * expense_id references expense
 * index on [:expense_id, :user_id], unique: true
+
+## Comment
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id      | integer   | not null, primary key |
+| split_id    | integer   | not null, indexed, foreign key |
+| author_id   | integer      | not null, indexed, foreign key|
+| comment     | text         |                       |
+
+* split_id references split
+* author_id references user
 
 ## friendship
 
