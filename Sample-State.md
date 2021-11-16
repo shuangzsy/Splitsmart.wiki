@@ -59,7 +59,7 @@
     }
     errors: {
       login: ["Incorrect email/password combination"],
-      signUp: ["Password is too short", "Email address has already been used"]
+      signUp: ["Password is too short", "Email address has already been taken"]
     }
     session: {
       currentUserId: 1
