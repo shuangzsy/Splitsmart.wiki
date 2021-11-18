@@ -9,9 +9,7 @@ Splitsmart, a Splitwise clone, is a tool for friends and roommates to track bill
 Logged in users can add expense with other people and settle up the bill
 ## 4. Friending (11/24/2021, 1 days)
 Logged in users can add friends
-## 4. Expenses (11/25/2021, 2 days)
-Logged in users can add expense with other people and settle up the bill
-## 5. Transaction History (11/27/2021, 2 days)
+## 5. Transaction History (11/26/2021, 2 days)
 Logged in users can view their transaction history
 ## 6. Comments (11/28/2021, 0.5 days)
 Users can add comments to their expense
