@@ -10,7 +10,7 @@
     * UnsettledExpenseIndexItem
     * CommentIndex
       * CommentIndexItem
-  * CreatExpenseComponent
+  * CreateExpenseComponent
       * ExpenseForm
   * FriendIndex
     * FriendIndexItem
