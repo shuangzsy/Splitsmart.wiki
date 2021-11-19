@@ -23,13 +23,24 @@
 | total_expense | integer   | not null              |
 | creator_id    | string    | not null, indexed,foreign key |
 | create_date   | date      | not null                      |
-| group_name        | string    |                        |
+| group_id        | integer |                        |
 | settled      | boolean   |not null|
 | created_at      | datetime  | not null                      |
 | updated_at      | datetime  |  not null                     |
 
 * creator_id references users
 * index on creator_id 
+
+## group
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| group_id    | integer   | not null, primary key |
+| group_name  | integer   | not nul |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+* group_id references expenses
+* index on group_id
 
 ## split
 
