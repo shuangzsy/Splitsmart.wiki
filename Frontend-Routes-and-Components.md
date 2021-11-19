@@ -4,17 +4,26 @@
   * SessionForm
 * /signup
   * SessionForm
-* /users/:userId
+* /dashboard
   * ProfileComponent
-  * ExpenseIndex
-    * ExpenseIndexItem
+  * UnsettledExpenseIndex
+    * UnsettledExpenseIndexItem
     * CommentIndex
-      * CommentIndexItem   
+      * CommentIndexItem
+  * CreatExpenseComponent
+      * ExpenseForm
   * FriendIndex
     * FriendIndexItem
-* /expense/new
-  * ExpenseForm
-* /expense/:expenseId
-  * ExpenseShow
-* /expense/:expenseId/edit
-  * ExpenseForm
+* /all
+  * ExpenseIndex
+    * ExpenseIndexItem
+      * CommentIndex
+        * CommentIndexItem
+* /activity
+  * RecentExpenseIndex
+    * RecentExpenseIndexItem
+      * CommentIndex
+        * CommentIndexItem
+* /groups/:id
+  * GroupExpenseIndex
+     * GroupExpenseIndexItem
