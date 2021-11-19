@@ -29,7 +29,8 @@
 | updated_at      | datetime  |  not null                     |
 
 * creator_id references users
-* index on creator_id 
+* index on creator_id
+* group_id references group 
 
 ## group
 | column name | data type | details               |
