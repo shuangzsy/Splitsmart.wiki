@@ -26,9 +26,11 @@
       }
     }
     group:{
-    groupId: 1,
-    groupName: "lunch"}
-
+      1:{
+       groupId: 1,
+       groupName: "lunch"
+      }
+    }
     splits:{
       1:{
         id: 1,
