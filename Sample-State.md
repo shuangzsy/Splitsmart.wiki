@@ -19,17 +19,22 @@
         id: 1,
         description: "Jenny's kitchen",
         totalExpense: 50,
-        creatorId: 1
+        creatorId: 1,
+        createDate: 10/20/2021,
+        groupId: 1,
+        settled: false
       }
     }
+    group:{
+    groupId: 1,
+    groupName: "lunch"}
+
     splits:{
       1:{
         id: 1,
         expenseId: 1,
         userId: 1,
         oweAmount: 20,
-        groupName: restaurant
-        settled: false
       }
       2:{
         id: 2,
