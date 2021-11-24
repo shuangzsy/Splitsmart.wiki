@@ -20,7 +20,7 @@
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | description   | text    | not null                      |
-| total_expense | integer   | not null              |
+| total_amount | float   | not null              |
 | creator_id    | string    | not null, indexed,foreign key |
 | create_date   | date      | not null                      |
 | group_id        | integer |                        |
@@ -50,7 +50,7 @@
 | id      | integer   | not null, primary key |
 | expense_id    | integer   | not null, indexed, foreign key |
 | user_id       | string    | not null, indexed, foreign key |
-| owe_amount    | integer   | not null              |
+| owe_amount    | float   | not null              |
 | created_at      | datetime  | not null                      |
 | updated_at      | datetime  |  not null                     |
   
