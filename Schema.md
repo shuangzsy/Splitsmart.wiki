@@ -21,7 +21,7 @@
 | id            | integer   | not null, primary key |
 | description   | text    | not null                      |
 | total_amount | float   | not null              |
-| creator_id    | string    | not null, indexed,foreign key |
+| creator_id    | integer    | not null, indexed,foreign key |
 | create_date   | date      | not null                      |
 | group_id        | integer |                        |
 | settled      | boolean   |not null|
