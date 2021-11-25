@@ -23,25 +23,14 @@
 | total_amount | float   | not null              |
 | creator_id    | integer    | not null, indexed,foreign key |
 | create_date   | date      | not null                      |
-| group_id        | integer |                        |
+| group_name        | string | indexed                       |
 | settled      | boolean   |not null|
 | created_at      | datetime  | not null                      |
 | updated_at      | datetime  |  not null                     |
 
 * creator_id references users
 * index on creator_id
-* group_id references group 
-
-## group
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| group_id    | integer   | not null, primary key |
-| group_name  | integer   | not nul |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-
-* group_id references expenses
-* index on group_id
+* index on group_name
 
 ## split
 
